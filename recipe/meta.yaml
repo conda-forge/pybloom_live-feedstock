@@ -1,13 +1,13 @@
 {% set name = "pybloom_live" %}
-{% set version = "3.1.0" %}
+{% set version = "5.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d0974d586ec76b58ed218b8b791ea0e71f30e2080437431f7992ae3732a54e4a
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: a45bec778c097e0f3481e1bf7b3888b3143860e5dba41a7da989aa59e1789584
 
 build:
   number: 0
